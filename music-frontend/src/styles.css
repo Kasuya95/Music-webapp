@@ -1,0 +1,6 @@
+body{ font-family: Arial, sans-serif; margin:0; padding:0; }
+.app{ padding-bottom:80px; }
+.page{ padding:20px; }
+.songs{ display:flex; flex-direction:column; gap:10px; }
+.song{ display:flex; justify-content:space-between; align-items:center; padding:10px; border:1px solid #eee; border-radius:6px; }
+.player{ position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid #ddd; padding:10px; }
